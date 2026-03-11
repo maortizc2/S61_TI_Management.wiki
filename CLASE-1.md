@@ -1,1 +1,0 @@
-notas de la clase numero 1 
